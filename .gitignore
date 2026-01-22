@@ -11,7 +11,7 @@ rclone/*
 tokens/*
 cookies/*
 mediainfo/*
-sabnzbd/*
+sbnzbd/*
 list_drives.txt
 shortener.txt
 cookies.txt
